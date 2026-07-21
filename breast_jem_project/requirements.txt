@@ -1,0 +1,21 @@
+torch
+torchvision
+tqdm
+Pillow
+numpy
+scipy
+scikit-learn
+matplotlib
+
+# Foundation-model appendix (Experiment 13):
+# foundation_features_extract.py pulls Phikon-v2 through the transformers
+# AutoModel / AutoImageProcessor path. Phikon-v2 (owkin/phikon-v2) is ungated.
+transformers>=4.40.0
+
+# UNI + LoRA + JEM scale-up (main_uni.py / uni_ood_eval.py) — optional:
+# needed only if running the foundation-model pipeline, not the RN-18 main.py.
+# UNI weights are gated: accept the license at https://huggingface.co/MahmoodLab/UNI
+# and `huggingface-cli login` before first use.
+timm>=1.0.0
+peft>=0.11.0
+huggingface_hub>=0.23.0

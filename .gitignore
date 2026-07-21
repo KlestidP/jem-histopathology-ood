@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Training runs and checkpoints
+runs*/
+*.pt
+*.pth
+
+# Evaluation and aggregation outputs
+ood_results/
+ensemble_results/
+finetune_ood_results/
+summary/
+*.npy
+*.npz
+
+# Datasets are never committed. Build them with the prepare_* scripts.
+data/
+datasets/
+
+# Thesis manuscript and presentation material live outside this repo.
+# This repo is code only.
+thesis*
+literature_review*
+predefense*
+pres_assets/
+*.tex
+*.pdf
+*.zip
+*.stackdump
+
+.ipynb_checkpoints/
+.DS_Store
